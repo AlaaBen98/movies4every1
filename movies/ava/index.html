@@ -21,12 +21,13 @@
     @media(max-width:700px){.poster-art{width:100%;max-width:300px;flex-basis:auto}.hero-content{flex-direction:column;align-items:flex-start;gap:25px}.concept-hero{min-height:0}}
   </style>
 <style id="m4e-side-ad-styles">
-.m4e-side-ad{display:none;position:fixed;top:120px;width:160px;overflow:hidden;z-index:9;text-align:center}
+.m4e-side-ad{display:block;position:fixed;top:120px;width:160px;overflow:hidden;z-index:9;text-align:center}
 .m4e-side-ad-left{left:max(10px,calc((100vw - 1200px)/2 - 170px));height:600px}
 .m4e-side-ad-right{right:max(10px,calc((100vw - 1200px)/2 - 170px));height:300px}
 .m4e-side-ad iframe{max-width:160px;border:0}
 @media (min-width:1600px){.m4e-side-ad{display:block}}
-@media (max-height:760px){.m4e-side-ad{top:90px}}
+@media (max-width:1599px){.m4e-side-ad{position:relative;top:auto;left:auto;right:auto;display:inline-block;vertical-align:top;margin:12px 4px;}}
+@media (max-height:760px) and (min-width:1600px){.m4e-side-ad{top:90px}}
 </style>
 </head>
 <body>
