@@ -254,12 +254,8 @@
 }
 
   
-.m4e-responsive-ad{display:none;width:100%;max-width:100%;margin:24px auto;text-align:center;overflow:hidden;clear:both}
-.m4e-responsive-ad iframe,.m4e-ad-rectangle iframe{border:0;max-width:100%}
-.m4e-ad-rectangle{display:block;width:300px;max-width:100%;min-height:250px;margin:28px auto;text-align:center;overflow:hidden;clear:both}
-@media(min-width:1025px){.m4e-ad-desktop{display:block}}
-@media(min-width:601px) and (max-width:1024px){.m4e-ad-tablet{display:block}}
-@media(max-width:600px){.m4e-ad-mobile{display:block}}
+.m4e-ad-responsive{display:block;width:100%;max-width:100%;min-height:50px;margin:24px auto;text-align:center;overflow:hidden;clear:both}
+.m4e-ad-responsive iframe,.m4e-ad-rectangle iframe{border:0;max-width:100%}
 </style>
 <style id="m4e-side-ad-styles">.m4e-side-ad{display:none;position:fixed;top:120px;width:160px;overflow:hidden;z-index:9;text-align:center}.m4e-side-ad-left{left:max(10px,calc((100vw - 1200px)/2 - 170px));height:600px}.m4e-side-ad-right{right:max(10px,calc((100vw - 1200px)/2 - 170px));height:300px}.m4e-side-ad iframe{max-width:160px;border:0}@media (min-width:1600px){.m4e-side-ad{display:block}}@media (max-height:760px){.m4e-side-ad{top:90px}}</style></head>
 
@@ -276,7 +272,7 @@
 <!-- AD PLACEMENT 1: MOVIE PAGE TOP -->
 <div class="ad-slot ad-movie-top" id="ad-movie-top">
   <div class="ad-placeholder">Advertisement</div>
-<div class="m4e-responsive-ad m4e-ad-desktop"><script>atOptions={'key':'06178ac344766d66dcadc0200170126b','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/06178ac344766d66dcadc0200170126b"></script></div><div class="m4e-responsive-ad m4e-ad-tablet"><script>atOptions={'key':'9bbc1aae8524d1be87561d0e780d9d38','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/9bbc1aae8524d1be87561d0e780d9d38"></script></div><div class="m4e-responsive-ad m4e-ad-mobile"><script>atOptions={'key':'a45d9dc638cc8983f54327d555a5bada','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/a45d9dc638cc8983f54327d555a5bada"></script></div>
+<div class="m4e-ad-responsive" data-desktop-key="06178ac344766d66dcadc0200170126b" data-desktop-width="728" data-desktop-height="90" data-tablet-key="9bbc1aae8524d1be87561d0e780d9d38" data-tablet-width="468" data-tablet-height="60" data-mobile-key="a45d9dc638cc8983f54327d555a5bada" data-mobile-width="320" data-mobile-height="50"></div>
 </div>
 
 <main>
@@ -422,6 +418,27 @@
 
 
 <!-- MS Ads Network additional unit -->
-<div class="m4e-responsive-ad m4e-ad-desktop"><script>atOptions={'key':'06178ac344766d66dcadc0200170126b','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/06178ac344766d66dcadc0200170126b"></script></div><div class="m4e-responsive-ad m4e-ad-tablet"><script>atOptions={'key':'9bbc1aae8524d1be87561d0e780d9d38','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/9bbc1aae8524d1be87561d0e780d9d38"></script></div><div class="m4e-responsive-ad m4e-ad-mobile"><script>atOptions={'key':'a45d9dc638cc8983f54327d555a5bada','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/a45d9dc638cc8983f54327d555a5bada"></script></div>
+<div class="m4e-ad-responsive" data-desktop-key="06178ac344766d66dcadc0200170126b" data-desktop-width="728" data-desktop-height="90" data-tablet-key="9bbc1aae8524d1be87561d0e780d9d38" data-tablet-width="468" data-tablet-height="60" data-mobile-key="a45d9dc638cc8983f54327d555a5bada" data-mobile-width="320" data-mobile-height="50"></div>
+<script>
+(function(){
+  function loadResponsiveAd(slot){
+    var w=window.innerWidth, key, width, height;
+    if(w<=600){key=slot.dataset.mobileKey;width=slot.dataset.mobileWidth;height=slot.dataset.mobileHeight;}
+    else if(w<=1024){key=slot.dataset.tabletKey;width=slot.dataset.tabletWidth;height=slot.dataset.tabletHeight;}
+    else{key=slot.dataset.desktopKey;width=slot.dataset.desktopWidth;height=slot.dataset.desktopHeight;}
+    if(!key||slot.dataset.loaded==="1")return;
+    slot.dataset.loaded="1";
+    slot.style.maxWidth=width+"px";
+    slot.style.minHeight=height+"px";
+    window.atOptions={key:key,format:"iframe",height:Number(height),width:Number(width),params:{}};
+    var script=document.createElement("script");
+    script.dataset.cfasync="false";
+    script.src="https://bancadeltempoidea.org/22/"+key;
+    script.async=false;
+    slot.appendChild(script);
+  }
+  document.querySelectorAll(".m4e-ad-responsive").forEach(loadResponsiveAd);
+})();
+</script>
 </body>
 </html>
