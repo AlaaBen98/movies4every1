@@ -6,8 +6,8 @@ a{color:inherit;text-decoration:none}
 .container{width:min(1150px,92%);margin:auto}
 header{height:72px;background:rgba(9,11,16,.96);border-bottom:1px solid var(--border);display:flex;align-items:center}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
-.logo span{color:var(--accent)}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px;color:var(--accent)}
+.logo span{color:var(--text)}
 .back{color:#b1bac9;font-size:14px}.back:hover{color:var(--accent)}
 .hero{position:relative;min-height:560px;display:flex;align-items:center;background:linear-gradient(90deg,#090b10 4%,rgba(9,11,16,.93) 42%,rgba(9,11,16,.35) 100%),linear-gradient(0deg,#090b10 0%,transparent 45%),var(--hero-poster) center 30%/cover}
 .hero-content{display:flex;align-items:center;gap:45px;padding:55px 0}
