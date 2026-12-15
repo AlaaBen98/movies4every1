@@ -11,20 +11,20 @@
   <link rel="canonical" href="https://movies4every1.pages.dev/anime/">
   <link rel="stylesheet" href="/assets/movie.css">
   <style>
-    .recaps-intro{padding:48px 0 22px}
+    .anime-nav{display:flex;gap:25px;color:#aeb7c6;font-size:14px}\n    .anime-nav a:hover,.anime-nav a[aria-current="page"]{color:var(--accent)}\n    @media(max-width:650px){.anime-nav{gap:12px;font-size:12px}}\n    .recaps-intro{padding:48px 0 22px}
     .crumb-yellow{color:var(--accent)}
     .crumb-white{color:var(--text)}
     .recaps-intro h1{margin:26px 0 12px;font-size:clamp(30px,5vw,44px)}
     .recaps-intro p{max-width:680px;color:#aeb7c6;line-height:1.7}
-    .recap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),260px));justify-content:center;gap:30px;padding:20px 0 55px}
-    .recap-card{min-width:0;transition:transform .2s ease}
+    .recap-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;padding:20px 0 55px}
+    .recap-card{min-width:0;cursor:pointer;transition:transform .2s ease}
     .recap-card:hover{transform:translateY(-5px)}
-    .recap-poster{aspect-ratio:2/3;overflow:hidden;border-radius:9px;border:1px solid rgba(255,255,255,.12);background:#11151e}
-    .recap-poster img{width:100%;height:100%;object-fit:cover;display:block}
-    .recap-card h2{font-size:16px;margin:11px 0 5px}
+    .recap-poster{position:relative;aspect-ratio:2/3;overflow:hidden;border-radius:9px;border:1px solid var(--border);background:#191f2b}
+    .recap-poster img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}\n    .recap-card:hover .recap-poster img{transform:scale(1.04)}
+    .recap-card h2{font-size:15px;line-height:1.4;margin:11px 0 5px}
     .recap-meta{font-size:12px;color:#aeb7c6}
     .recap-label{display:inline-block;margin-top:10px;padding:5px 8px;border-radius:4px;background:rgba(232,180,79,.14);color:#e8b44f;font-size:11px}
-    .m4e-side-ad{display:none;position:fixed;top:120px;width:160px;overflow:hidden;z-index:9;text-align:center}
+    @media(max-width:950px){.recap-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}\n    @media(max-width:650px){.recap-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}}\n    .m4e-side-ad{display:none;position:fixed;top:120px;width:160px;overflow:hidden;z-index:9;text-align:center}
     .m4e-side-ad-left{left:max(10px,calc((100vw - 1200px)/2 - 170px));height:600px}
     .m4e-side-ad-right{right:max(10px,calc((100vw - 1200px)/2 - 170px));height:300px}
     .m4e-side-ad iframe{max-width:160px;border:0}
@@ -38,7 +38,7 @@
 <body>
 <aside class="m4e-side-ad m4e-side-ad-left" aria-label="Advertisement"><script>atOptions={'key':'fbb23263aeea18983e1b93812d42cc07','format':'iframe','height':600,'width':160,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/fbb23263aeea18983e1b93812d42cc07"></script></aside>
 <aside class="m4e-side-ad m4e-side-ad-right" aria-label="Advertisement"><script>atOptions={'key':'6b21323b13e83d975c8287cc9bb4c325','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync="false" src="https://bancadeltempoidea.org/22/6b21323b13e83d975c8287cc9bb4c325"></script></aside>
-<header><div class="container nav"><a class="logo" href="/">MOVIES<span>4</span>EVER<span>1</span></a><a class="back" href="/">← Back to Home</a></div></header>
+<header><div class="container nav"><a class="logo" href="/">MOVIES<span>4</span>EVER<span>1</span></a><nav class="anime-nav"><a href="/">Home</a><a href="/#movies">Movies</a><a href="/anime/" aria-current="page">Anime Recaps</a><a href="/#about">About</a></nav></div></header>
 <div class="m4e-ad-responsive ad-top" data-desktop-key="06178ac344766d66dcadc0200170126b" data-desktop-width="728" data-desktop-height="90" data-tablet-key="9bbc1aae8524d1be87561d0e780d9d38" data-tablet-width="468" data-tablet-height="60" data-mobile-key="a45d9dc638cc8983f54327d555a5bada" data-mobile-width="320" data-mobile-height="50"></div>
 <main class="container">
   <section class="recaps-intro"><div class="tag"><span class="crumb-yellow">Movies</span><span class="crumb-white">4</span><span class="crumb-yellow">Ever</span><span class="crumb-white">1</span><span class="crumb-yellow"> · Anime</span></div><h1>Anime Recaps</h1><p>Discover concise anime recap videos. Each listing is clearly identified as a recap, not a complete anime series or full episode.</p></section>
